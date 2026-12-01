@@ -1,0 +1,7 @@
+{
+  "name": "pi-thinking-in-chinese",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Localize Pi coding agent system prompts and request Chinese reasoning."
+}
